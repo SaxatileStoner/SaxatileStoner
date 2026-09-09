@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 
 <p>Associates Degree from Wayne Community College ... Complete</p>
 <p>Bachlors Degree from Univesity of Maryland Global Campus ... Complete</p>
-<p>Masters Degree from University of Arizona ... In Progress</p>
+<p>Masters Degree from University of Arizona ... Complete</p>
 
 ### 💬 Contact
 
