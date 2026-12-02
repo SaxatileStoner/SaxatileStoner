@@ -13,10 +13,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi There, It's Me, <i>`Cali Stoner`</i> 👋
-# <b>`26`</b> <i>`She/Her They/Them`</i>
-
-<br>
+# Hi There, It's Me, `Cali Stoner` 👋
+`26` `She/Her They/Them` 🏳️‍⚧️
 
 # ✌️ About Me
 
