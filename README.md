@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 
 # Hi, I'm `Cali` 👋
-`26` `She/Her` `They/Them` 🏳️‍⚧️
+`26` `She/Her // They/Them` 🏳️‍⚧️
 
 # ✌️ About Me
 
