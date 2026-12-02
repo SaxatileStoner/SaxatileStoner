@@ -21,8 +21,11 @@ Here are some ideas to get you started:
 # ✌️ About Me
 
 Software Engineer
+
 Computer Scientist
+
 Web Developer
+
 Indie Game Developer
 
 # 🔭 Projects
@@ -31,9 +34,11 @@ Graduate Projects: [University of Arizona GitHub](https://github.com/cstoner-ari
 
 # 🏫 Education
 
-<p>Associates Degree from Wayne Community College ... Complete</p>
-<p>Bachlors Degree from Univesity of Maryland Global Campus ... Complete</p>
-<p>Masters Degree from University of Arizona ... Complete</p>
+Associates Degree from Wayne Community College ... Complete
+
+Bachlors Degree from Univesity of Maryland Global Campus ... Complete
+
+Masters Degree from University of Arizona ... Complete
 
 # 💬 Contact
 
