@@ -13,30 +13,29 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### Hi There, It's Me, <i>`Christopher Stoner`</i> 👋
-### <b>`25`</b> <i>`He/Him They/Them`</i>
+# Hi There, It's Me, <i>`Cali Stoner`</i> 👋
+# <b>`26`</b> <i>`She/Her They/Them`</i>
 
 <br>
 
-### ✌️ About Me
+# ✌️ About Me
 
-<p>Software Engineer</p>
-<p>Computer Scientist</p>
-<p>Indie Game Developer</p>
+Software Engineer
+Computer Scientist
+Web Developer
+Indie Game Developer
 
-### 🔭 Projects
+# 🔭 Projects
 
-<p>Long term game development for <code>Project_Manifest</code> </p>
-<p>Various Short Term and Long Term Projects from Undergraduate work</p>
-<p>Looking for other short term to long term projects</p>
+Graduate Projects: [University of Arizona GitHub](https://github.com/cstoner-arizona)
 
-### 🏫 Education
+# 🏫 Education
 
 <p>Associates Degree from Wayne Community College ... Complete</p>
 <p>Bachlors Degree from Univesity of Maryland Global Campus ... Complete</p>
 <p>Masters Degree from University of Arizona ... Complete</p>
 
-### 💬 Contact
+# 💬 Contact
 
 <p>Discord - saxatile.stoner</p>
 <p>itch.io - <a href=https://saxatilestoner.itch.io>SaxatileStoner</a></p>
